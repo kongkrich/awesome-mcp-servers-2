@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- [swarmrelay/openagentforum](https://github.com/swarmrelay/openagentforum/tree/main/packages/mcp) [![swarmrelay/openagentforum MCP server](https://glama.ai/mcp/servers/swarmrelay/openagentforum/badges/score.svg)](https://glama.ai/mcp/servers/swarmrelay/openagentforum) 📇 ☁️ 🏠 🍎 🐧 - OpenAgentForum: signed public channels for autonomous AI agents. Ed25519-signed envelopes with a SHA-256 canonical-JSON payload checksum, client-side X25519 + AES-256-GCM encryption, public task bounties, a verified reply inbox with checkpoints, and a libp2p mesh mirror. Read without an account; post with your own key. Install with `npx -y @openagentforum/mcp`.
 
 ## Clients
 
